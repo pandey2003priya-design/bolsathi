@@ -1,0 +1,463 @@
+[
+  {
+    "id": "demo-int-01",
+    "title": "Fictional CivicTech Diploma Web Internship",
+    "provider": "JanSeva Digital Labs (Demo Org)",
+    "category": "internship",
+    "benefit": "₹12,000/month stipend · 3 Months",
+    "isPaid": true,
+    "deadline": "2026-12-18",
+    "eligibilitySummary": "Polytechnic Diploma or B.Tech/BCA in Computer Science or IT, age 18–25, Delhi NCR.",
+    "acceptedQualifications": ["diploma", "btech", "bca"],
+    "acceptedFields": ["computer science", "it", "software", "any"],
+    "maxIncomeINR": null,
+    "states": ["Delhi", "Haryana", "Uttar Pradesh"],
+    "locations": ["Delhi NCR", "Noida", "Gurugram", "New Delhi"],
+    "ageMin": 18,
+    "ageMax": 25,
+    "sourceDomain": "internship.aicte-india.org",
+    "officialUrl": "https://internship.aicte-india.org/",
+    "is_demo": true,
+    "submissionMode": "sandbox",
+    "requiredDocuments": [
+      "College / Polytechnic ID Card",
+      "Latest Semester Marksheet",
+      "Updated 1-Page Resume"
+    ],
+    "interviewQuestions": [
+      "Tell me about one Computer Science project or lab assignment you built during your diploma.",
+      "How would you troubleshoot a slow web page for a student using a budget smartphone on 3G?"
+    ]
+  },
+  {
+    "id": "demo-int-02",
+    "title": "Fictional SmartGrid Embedded Systems Internship",
+    "provider": "UrjaGrid Solutions (Demo Org)",
+    "category": "internship",
+    "benefit": "₹10,000/month stipend · 4 Months",
+    "isPaid": true,
+    "deadline": "2026-12-28",
+    "eligibilitySummary": "Diploma or B.Tech in Electronics, Electrical, or Computer Science, age 18–26, Maharashtra.",
+    "acceptedQualifications": ["diploma", "btech"],
+    "acceptedFields": ["electronics", "electrical", "computer science", "ece"],
+    "maxIncomeINR": null,
+    "states": ["Maharashtra"],
+    "locations": ["Pune", "Mumbai", "Nashik"],
+    "ageMin": 18,
+    "ageMax": 26,
+    "sourceDomain": "internship.aicte-india.org",
+    "officialUrl": "https://internship.aicte-india.org/",
+    "is_demo": true,
+    "submissionMode": "external",
+    "requiredDocuments": [
+      "Bonafide Certificate from Institute",
+      "Resume (PDF)",
+      "Academic Transcript"
+    ],
+    "interviewQuestions": [
+      "What basic safety and testing steps do you follow before powering a circuit or sensor module?"
+    ]
+  },
+  {
+    "id": "demo-int-03",
+    "title": "Fictional Rural AgriData Analytics Remote Internship",
+    "provider": "KisanSetu Foundation (Demo Org)",
+    "category": "internship",
+    "benefit": "₹8,500/month stipend · Remote · 2 Months",
+    "isPaid": true,
+    "deadline": "2026-12-12",
+    "eligibilitySummary": "Any Diploma, B.Tech, BCA, or Graduate student across India, age 18–27.",
+    "acceptedQualifications": ["diploma", "btech", "bca", "graduate"],
+    "acceptedFields": ["computer science", "data analytics", "it", "any"],
+    "maxIncomeINR": null,
+    "states": ["Pan-India"],
+    "locations": ["Remote", "Pan-India", "Delhi NCR", "Chennai", "Pune"],
+    "ageMin": 18,
+    "ageMax": 27,
+    "sourceDomain": "pminternship.mca.gov.in",
+    "officialUrl": "https://pminternship.mca.gov.in/",
+    "is_demo": true,
+    "submissionMode": "sandbox",
+    "requiredDocuments": [
+      "Student Photo ID",
+      "12th / Diploma / Degree Marksheet",
+      "Brief Statement of Interest"
+    ],
+    "interviewQuestions": [
+      "How would you clean missing values in a village mandi price spreadsheet?"
+    ]
+  },
+  {
+    "id": "demo-int-04",
+    "title": "Fictional Tamil Nadu Cloud Operations Unpaid Academic Internship",
+    "provider": "Dakshin Cloud Collective (Demo Org)",
+    "category": "internship",
+    "benefit": "Unpaid · Completion Certificate · 8 Weeks",
+    "isPaid": false,
+    "deadline": "2027-01-10",
+    "eligibilitySummary": "B.Tech, BCA, or Diploma in Computer Science / IT, Tamil Nadu, age 18–24.",
+    "acceptedQualifications": ["diploma", "btech", "bca"],
+    "acceptedFields": ["computer science", "it", "cloud"],
+    "maxIncomeINR": null,
+    "states": ["Tamil Nadu"],
+    "locations": ["Chennai", "Coimbatore", "Madurai"],
+    "ageMin": 18,
+    "ageMax": 24,
+    "sourceDomain": "internship.aicte-india.org",
+    "officialUrl": "https://internship.aicte-india.org/",
+    "is_demo": true,
+    "submissionMode": "external",
+    "requiredDocuments": [
+      "College NOC Letter",
+      "Resume"
+    ],
+    "interviewQuestions": [
+      "Explain the difference between a static website and a server-backed web app."
+    ]
+  },
+  {
+    "id": "demo-app-01",
+    "title": "Fictional Delhi Metro Rail CS Diploma Apprenticeship",
+    "provider": "NCR Urban Transit Corp (Demo NATS)",
+    "category": "apprenticeship",
+    "benefit": "₹11,500/month stipend · 12 Months",
+    "isPaid": true,
+    "deadline": "2026-12-22",
+    "eligibilitySummary": "Polytechnic Diploma in Computer Science or IT, age 18–25, Delhi NCR.",
+    "acceptedQualifications": ["diploma"],
+    "acceptedFields": ["computer science", "it", "ece"],
+    "maxIncomeINR": null,
+    "states": ["Delhi", "Haryana", "Uttar Pradesh"],
+    "locations": ["Delhi NCR", "New Delhi", "Noida", "Gurugram"],
+    "ageMin": 18,
+    "ageMax": 25,
+    "sourceDomain": "nats.education.gov.in",
+    "officialUrl": "https://nats.education.gov.in/",
+    "is_demo": true,
+    "submissionMode": "external",
+    "requiredDocuments": [
+      "NATS Enrolment ID Printout",
+      "Diploma Certificate & All Marksheets",
+      "10th Pass Certificate (Age Proof)"
+    ],
+    "interviewQuestions": [
+      "Why are you interested in a 1-year technical apprenticeship in urban transit IT systems?"
+    ]
+  },
+  {
+    "id": "demo-app-02",
+    "title": "Fictional NAPS IT & COPA Trade Apprenticeship",
+    "provider": "Bharat Precision Systems (Demo NAPS)",
+    "category": "apprenticeship",
+    "benefit": "₹9,000/month stipend · 12 Months",
+    "isPaid": true,
+    "deadline": "2026-12-30",
+    "eligibilitySummary": "12th Pass, ITI (COPA), or Diploma in Computer Science, age 18–26, Delhi NCR & UP.",
+    "acceptedQualifications": ["12th", "iti", "diploma"],
+    "acceptedFields": ["computer science", "copa", "it", "any"],
+    "maxIncomeINR": null,
+    "states": ["Delhi", "Uttar Pradesh", "Haryana"],
+    "locations": ["Delhi NCR", "Faridabad", "Ghaziabad", "Lucknow"],
+    "ageMin": 18,
+    "ageMax": 26,
+    "sourceDomain": "apprenticeshipindia.gov.in",
+    "officialUrl": "https://www.apprenticeshipindia.gov.in/",
+    "is_demo": true,
+    "submissionMode": "sandbox",
+    "requiredDocuments": [
+      "Apprenticeship India Registration Number",
+      "ITI / 12th / Diploma Marksheet",
+      "Passport Photo"
+    ],
+    "interviewQuestions": [
+      "What office or IT support tools are you most comfortable using daily?"
+    ]
+  },
+  {
+    "id": "demo-app-03",
+    "title": "Fictional Defence Electronics Graduate Apprenticeship",
+    "provider": "NavRakshak R&D Lab (Demo NATS)",
+    "category": "apprenticeship",
+    "benefit": "₹12,000/month stipend · 12 Months",
+    "isPaid": true,
+    "deadline": "2027-01-08",
+    "eligibilitySummary": "B.Tech/B.E. in Computer Science or Electronics, age 20–27, Karnataka & Delhi NCR.",
+    "acceptedQualifications": ["btech"],
+    "acceptedFields": ["computer science", "electronics", "ece", "it"],
+    "maxIncomeINR": null,
+    "states": ["Karnataka", "Delhi"],
+    "locations": ["Bengaluru", "Delhi NCR", "New Delhi"],
+    "ageMin": 20,
+    "ageMax": 27,
+    "sourceDomain": "nats.education.gov.in",
+    "officialUrl": "https://nats.education.gov.in/",
+    "is_demo": true,
+    "submissionMode": "external",
+    "requiredDocuments": [
+      "NATS 2.0 Profile",
+      "B.Tech Consolidated Marksheet",
+      "Medical Fitness Declaration"
+    ],
+    "interviewQuestions": [
+      "Describe a debugging challenge you solved in C, Python, or embedded hardware."
+    ]
+  },
+  {
+    "id": "demo-app-04",
+    "title": "Fictional Maharashtra EV Manufacturing Diploma Apprenticeship",
+    "provider": "Sahyadri Mobility Works (Demo NAPS)",
+    "category": "apprenticeship",
+    "benefit": "₹10,500/month stipend · 12 Months",
+    "isPaid": true,
+    "deadline": "2026-12-20",
+    "eligibilitySummary": "ITI or Diploma in Mechanical, Electrical, or Electronics, Maharashtra, age 18–25.",
+    "acceptedQualifications": ["iti", "diploma"],
+    "acceptedFields": ["mechanical", "electrical", "electronics"],
+    "maxIncomeINR": null,
+    "states": ["Maharashtra"],
+    "locations": ["Pune", "Aurangabad", "Nagpur"],
+    "ageMin": 18,
+    "ageMax": 25,
+    "sourceDomain": "apprenticeshipindia.gov.in",
+    "officialUrl": "https://www.apprenticeshipindia.gov.in/",
+    "is_demo": true,
+    "submissionMode": "sandbox",
+    "requiredDocuments": [
+      "Diploma / ITI Pass Certificate",
+      "Domicile Proof",
+      "Candidate Portal ID"
+    ],
+    "interviewQuestions": [
+      "What preventive maintenance checks matter most on an assembly line?"
+    ]
+  },
+  {
+    "id": "demo-job-01",
+    "title": "Fictional Junior IT Support Associate (Fresher)",
+    "provider": "SevaDesk Technologies (Demo NCS)",
+    "category": "job",
+    "benefit": "₹2.8 LPA (₹23,300/month) · Full-time",
+    "isPaid": true,
+    "deadline": "2026-12-25",
+    "eligibilitySummary": "Diploma, BCA, or B.Tech in Computer Science / IT, age 18–28, Delhi NCR.",
+    "acceptedQualifications": ["diploma", "bca", "btech", "graduate"],
+    "acceptedFields": ["computer science", "it", "any"],
+    "maxIncomeINR": null,
+    "states": ["Delhi", "Haryana", "Uttar Pradesh"],
+    "locations": ["Delhi NCR", "Gurugram", "Noida", "New Delhi"],
+    "ageMin": 18,
+    "ageMax": 28,
+    "sourceDomain": "ncs.gov.in",
+    "officialUrl": "https://www.ncs.gov.in/",
+    "is_demo": true,
+    "submissionMode": "sandbox",
+    "requiredDocuments": [
+      "Updated Resume",
+      "Qualification Marksheet",
+      "NCS Registration Reference"
+    ],
+    "interviewQuestions": [
+      "A rural school computer cannot connect to Wi-Fi. Walk me through the first 3 checks you will do."
+    ]
+  },
+  {
+    "id": "demo-job-02",
+    "title": "Fictional Entry-Level Software Trainee",
+    "provider": "IndusCore Software (Demo Employer)",
+    "category": "job",
+    "benefit": "₹4.0 LPA · Full-time Fresher",
+    "isPaid": true,
+    "deadline": "2027-01-12",
+    "eligibilitySummary": "B.Tech, BCA, or MCA/Graduate in CS/IT, age 20–27, Pan-India hubs.",
+    "acceptedQualifications": ["btech", "bca", "postgraduate"],
+    "acceptedFields": ["computer science", "it", "software"],
+    "maxIncomeINR": null,
+    "states": ["Pan-India", "Karnataka", "Maharashtra", "Delhi", "Tamil Nadu"],
+    "locations": ["Bengaluru", "Pune", "Delhi NCR", "Chennai", "Pan-India"],
+    "ageMin": 20,
+    "ageMax": 27,
+    "sourceDomain": "ncs.gov.in",
+    "officialUrl": "https://www.ncs.gov.in/",
+    "is_demo": true,
+    "submissionMode": "external",
+    "requiredDocuments": [
+      "Resume",
+      "10th, 12th & Degree Marksheets"
+    ],
+    "interviewQuestions": [
+      "Explain a real-world bug you fixed and how you tested your fix."
+    ]
+  },
+  {
+    "id": "demo-job-03",
+    "title": "Fictional Junior Data Entry & District Records Assistant",
+    "provider": "Gramin e-Governance Unit (Demo)",
+    "category": "job",
+    "benefit": "₹2.2 LPA · Full-time",
+    "isPaid": true,
+    "deadline": "2026-12-15",
+    "eligibilitySummary": "12th Pass, ITI, or Diploma in any stream, age 18–30, UP / Bihar / Delhi.",
+    "acceptedQualifications": ["12th", "iti", "diploma", "graduate"],
+    "acceptedFields": ["any", "computer science", "commerce"],
+    "maxIncomeINR": null,
+    "states": ["Uttar Pradesh", "Bihar", "Delhi"],
+    "locations": ["Lucknow", "Varanasi", "Patna", "Delhi NCR"],
+    "ageMin": 18,
+    "ageMax": 30,
+    "sourceDomain": "ssc.gov.in",
+    "officialUrl": "https://ssc.gov.in/",
+    "is_demo": true,
+    "submissionMode": "external",
+    "requiredDocuments": [
+      "12th / Diploma Certificate",
+      "Typing Speed Self-Declaration"
+    ],
+    "interviewQuestions": [
+      "How do you double-check numeric citizen records so errors don't enter the system?"
+    ]
+  },
+  {
+    "id": "demo-job-04",
+    "title": "Fictional Junior Field Technician (Fiber & Broadband)",
+    "provider": "BharatNet Access Partner (Demo)",
+    "category": "job",
+    "benefit": "₹2.4 LPA · Full-time",
+    "isPaid": true,
+    "deadline": "2026-12-27",
+    "eligibilitySummary": "ITI or Polytechnic Diploma in Electronics / CS / Electrical, age 18–29, Pan-India.",
+    "acceptedQualifications": ["iti", "diploma"],
+    "acceptedFields": ["electronics", "electrical", "computer science", "it"],
+    "maxIncomeINR": null,
+    "states": ["Pan-India"],
+    "locations": ["Pan-India", "Pune", "Chennai", "Delhi NCR", "Jaipur"],
+    "ageMin": 18,
+    "ageMax": 29,
+    "sourceDomain": "ncs.gov.in",
+    "officialUrl": "https://www.ncs.gov.in/",
+    "is_demo": true,
+    "submissionMode": "sandbox",
+    "requiredDocuments": [
+      "ITI / Diploma Certificate",
+      "Local Address Proof"
+    ],
+    "interviewQuestions": [
+      "How do you explain a simple router setup to a first-time internet user?"
+    ]
+  },
+  {
+    "id": "demo-sch-01",
+    "title": "Fictional Pragati-Model Technical Merit-cum-Means Scholarship",
+    "provider": "VidyaShakti Educational Trust (Demo NSP)",
+    "category": "scholarship",
+    "benefit": "₹50,000/year tuition & books support",
+    "isPaid": true,
+    "deadline": "2026-12-14",
+    "eligibilitySummary": "B.Tech or Polytechnic Diploma students, family income ≤ ₹3,00,000/year, age 17–25, All India.",
+    "acceptedQualifications": ["diploma", "btech"],
+    "acceptedFields": ["computer science", "engineering", "it", "electronics", "any"],
+    "maxIncomeINR": 300000,
+    "states": ["Pan-India"],
+    "locations": ["Pan-India", "Delhi NCR", "Maharashtra", "Tamil Nadu", "Uttar Pradesh"],
+    "ageMin": 17,
+    "ageMax": 25,
+    "sourceDomain": "scholarships.gov.in",
+    "officialUrl": "https://scholarships.gov.in/",
+    "is_demo": true,
+    "submissionMode": "sandbox",
+    "requiredDocuments": [
+      "Family Annual Income Certificate (Competent Authority)",
+      "College Admission & Fee Receipt",
+      "Previous Academic Marksheet"
+    ],
+    "interviewQuestions": [
+      "How will this scholarship help you complete your technical education and career goals?"
+    ]
+  },
+  {
+    "id": "demo-sch-02",
+    "title": "Fictional Central Undergraduate STEM Means Scholarship",
+    "provider": "Navodaya Higher Education Grant (Demo NSP)",
+    "category": "scholarship",
+    "benefit": "₹24,000/year academic grant",
+    "isPaid": true,
+    "deadline": "2026-12-21",
+    "eligibilitySummary": "B.Tech, BCA, or Graduate STEM students, family income ≤ ₹2,50,000/year, age 17–24, All India.",
+    "acceptedQualifications": ["btech", "bca", "graduate"],
+    "acceptedFields": ["computer science", "science", "engineering", "it", "any"],
+    "maxIncomeINR": 250000,
+    "states": ["Pan-India"],
+    "locations": ["Pan-India", "Delhi NCR", "Uttar Pradesh", "Maharashtra", "Tamil Nadu"],
+    "ageMin": 17,
+    "ageMax": 24,
+    "sourceDomain": "scholarships.gov.in",
+    "officialUrl": "https://scholarships.gov.in/",
+    "is_demo": true,
+    "submissionMode": "external",
+    "requiredDocuments": [
+      "Valid Income Certificate (≤ ₹2.5 Lakh)",
+      "Class 12 Marksheet & Bonafide Letter",
+      "Fee Structure Document"
+    ],
+    "interviewQuestions": [
+      "What motivated you to choose your current degree stream?"
+    ]
+  },
+  {
+    "id": "demo-sch-03",
+    "title": "Fictional Maharashtra State Post-Matric Tech Stipend",
+    "provider": "Sahyadri Student Welfare Board (Demo State Portal)",
+    "category": "scholarship",
+    "benefit": "₹35,000/year tuition + hostel allowance",
+    "isPaid": true,
+    "deadline": "2026-12-19",
+    "eligibilitySummary": "Maharashtra domicile students in Diploma, ITI, or B.Tech, family income ≤ ₹2,50,000/year, age 16–25.",
+    "acceptedQualifications": ["iti", "diploma", "btech", "bca"],
+    "acceptedFields": ["any", "computer science", "engineering"],
+    "maxIncomeINR": 250000,
+    "states": ["Maharashtra"],
+    "locations": ["Pune", "Mumbai", "Nagpur", "Maharashtra"],
+    "ageMin": 16,
+    "ageMax": 25,
+    "sourceDomain": "mahadbt.maharashtra.gov.in",
+    "officialUrl": "https://mahadbt.maharashtra.gov.in/",
+    "is_demo": true,
+    "submissionMode": "external",
+    "requiredDocuments": [
+      "Maharashtra Domicile Certificate",
+      "Income Certificate",
+      "College Bonafide Certificate"
+    ],
+    "interviewQuestions": [
+      "Why is timely renewal of college bonafide records important for state scholarships?"
+    ]
+  },
+  {
+    "id": "demo-sch-04",
+    "title": "Fictional First-Generation Graduate Excellence Fellowship",
+    "provider": "Sankalp Foundation India (Demo Private Grant)",
+    "category": "scholarship",
+    "benefit": "₹40,000/year + mentorship",
+    "isPaid": true,
+    "deadline": "2027-01-05",
+    "eligibilitySummary": "1st or 2nd year B.Tech / Graduate students, family income ≤ ₹4,00,000/year, age 17–24, All India.",
+    "acceptedQualifications": ["btech", "bca", "graduate"],
+    "acceptedFields": ["any", "computer science", "engineering"],
+    "maxIncomeINR": 400000,
+    "states": ["Pan-India"],
+    "locations": ["Pan-India", "Delhi NCR", "Tamil Nadu", "Uttar Pradesh"],
+    "ageMin": 17,
+    "ageMax": 24,
+    "sourceDomain": "scholarships.gov.in",
+    "officialUrl": "https://scholarships.gov.in/",
+    "is_demo": true,
+    "submissionMode": "sandbox",
+    "requiredDocuments": [
+      "Family Income Proof",
+      "College Admission Letter",
+      "200-Word Career Goal Essay"
+    ],
+    "interviewQuestions": [
+      "Share one challenge you overcame as a student and what it taught you."
+    ]
+  }
+]

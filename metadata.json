@@ -1,0 +1,6 @@
+{
+  "name": "BolSaathi — India's Voice-First Career & Scholarship Assistant",
+  "description": "Aapka Career, Aapki Awaaz. Voice-first AI career and scholarship assistant helping Indian students discover and apply for verified jobs, internships, apprenticeships, and scholarships in Hindi, Hinglish, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
